@@ -24,10 +24,12 @@ export default function Cart({ items, onRemove, onPlaceOrder }) {
         ))}
       </ul>
       <p><strong>Total: ${total.toFixed(2)}</strong></p>
+
       <button
+        type="button"
         className="place-btn"
-        onClick={handlePlaceOrder}
         disabled={items.length === 0}
+        onClick={handlePlaceOrder}
       >
         Place Order
       </button>
